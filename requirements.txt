@@ -1,0 +1,37 @@
+# Core API
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# LLM Orchestration
+langchain
+langgraph
+
+# Indexing & Retrieval
+llama-index
+faiss-cpu
+
+# ML / Embeddings
+torch
+transformers
+sentence-transformers
+
+# Ingestion
+pypdf
+
+# Memory & Utils
+redis
+tqdm
+
+# Observability
+loguru
+opentelemetry-api
+opentelemetry-sdk
+
+# Dev & Testing
+pytest
+httpx
+black
+ruff
+mypy
